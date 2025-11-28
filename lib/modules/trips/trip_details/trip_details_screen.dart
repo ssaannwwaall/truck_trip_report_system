@@ -42,7 +42,7 @@ class TripDetailsScreen extends GetView<TripDetailsController> {
               CustomButton(
                 text: 'Generate PDF Report',
                 onPressed: controller.generatePDF,
-                icon: const Icon(Icons.picture_as_pdf),
+                //icon: const Icon(Icons.picture_as_pdf),
               ),
             ],
           ),

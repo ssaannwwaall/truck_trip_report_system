@@ -1,0 +1,65 @@
+{
+  "project_info": {
+    "project_number": "74944921599",
+    "firebase_url": "https://fir-1-ce429.firebaseio.com",
+    "project_id": "fir-1-ce429",
+    "storage_bucket": "fir-1-ce429.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:74944921599:android:6e70f802cefc9efa4af1ca",
+        "android_client_info": {
+          "package_name": "com.developerstech.digital_judge"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCphYbWa_yXzZpHUvicgK_tO5u5ECD91Gg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "74944921599-57ibb5brtulfqbc91vceha4pt80ca86i.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.developertech.ptb.books.ptbFlutter"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:74944921599:android:85de6c1ca6d1f03b4af1ca",
+        "android_client_info": {
+          "package_name": "com.truck.trip.reporting"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCphYbWa_yXzZpHUvicgK_tO5u5ECD91Gg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "74944921599-57ibb5brtulfqbc91vceha4pt80ca86i.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.developertech.ptb.books.ptbFlutter"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
